@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋 I’m Hopewell
+### Aspiring Full Stack Developer
 
-<!--
-**BlackSparx21/BlackSparx21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🌱 I’m learning **Java, Python, SQL, Angular**
+- 💻 I enjoy building small apps: quiz games, banking apps, and web pages
+- 📫 How to reach me: hope.mthunzim5@gmail.com
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Java | Python | SQL
+- HTML | CSS | Angular
+- Git | IntelliJ | VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- Java Banking App  
+- Engineering Science Quiz (Python)  
+- Angular Profile Page  
+
+---
+⭐️ From [BlackSparx](https://github.com/BlackSparx)
