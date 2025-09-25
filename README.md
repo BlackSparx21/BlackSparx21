@@ -26,7 +26,7 @@ Community sponsorship mobile app connecting donors with verified organisations.
 - Designed responsive forms for media uploads.  
 - Created backend services to store donation data/messages.  
 
-🔗 [Repo Link](https://github.com/YOUR_USERNAME/in-need-app) *(replace with real link)*  
+🔗 [Repo Link](https://github.com/BlackSparx21/in-need-app) *(replace with real link)*  
 
 ### 🟢 Java Banking App  
 Console banking system with login, deposits, withdrawals, transfers, and transaction history.  
